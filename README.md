@@ -28,6 +28,7 @@ Tecnologias
 - PDO e MySQL/MariaDB para conectar o PHP ao banco e executar consultas.
 - HTML, CSS e JavaScript para a interface, o layout responsivo e as interações da loja.
 - XAMPP para rodar o projeto localmente com Apache e MySQL.
+
 📂 Estrutura do projeto
 livrosesonhos/
 ├── config/
@@ -59,6 +60,8 @@ livrosesonhos/
 A árvore mostra os arquivos principais. Os controllers conduzem os fluxos, os models consultam e atualizam o banco, e as views exibem as telas.
 Exemplo de fluxo no código
 Ao abrir um livro na loja, o index.php encaminha a requisição para a ação produto() do LojaController. O controller consulta o model Vitrine para carregar o livro e suas variações. A view views/site/produto.php monta a tela com esses dados. Esse fluxo mostra a divisão do MVC na prática: controller conduz a operação, model acessa os dados e view apresenta a página.
+
+
 🚀 Como executar no XAMPP
 1. Coloque a pasta do projeto em C:\xampp\htdocs\livrosesonhos.
 2. Inicie Apache e MySQL no XAMPP. O projeto usa PHP com PDO MySQL, banco MySQL/MariaDB, HTML, CSS e JavaScript. O ambiente local foi conferido com PHP 8.5.13.
@@ -73,6 +76,7 @@ Se o projeto não abrir
 - Se o checkout voltar ao login, entre pela tela de cliente. A sessão do painel usa o login da equipe.
 Demonstração
 
+
 1. Loja e pedido. Escolha um livro com estoque, selecione a variação e adicione ao carrinho. Clique em Finalizar compra, entre com uma conta de cliente de teste, confirme o endereço e avance até a confirmação. Abra Meus pedidos para mostrar onde o cliente acompanha a compra.
 
 2. Painel administrativo. Entre como Luiza. Em Produtos, abra Variações para explicar a diferença entre o título e a edição vendida. Em Entradas de Mercadoria, mostre como a reposição é registrada por fornecedor. Abra Promoções para explicar como um desconto chega ao preço da loja.
@@ -83,6 +87,7 @@ Demonstração
 Pagamentos. O checkout apresenta Cartão e Pix como opções de demonstração. O código atual registra pedidos e deve ser usado com dados de teste. Ele não integra um serviço de pagamento real.
 
 PDF. Se a Dompdf estiver instalada, o relatório é baixado em PDF. Caso contrário, escolha Imprimir ou salvar como PDF na versão imprimível e use Salvar como PDF no navegador.
+
 
 
 👥 Equipe
