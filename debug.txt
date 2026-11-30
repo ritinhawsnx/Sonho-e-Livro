@@ -1,3 +1,0 @@
-2026-11-26T07:25:46+01:00 {"csrf":"638241ef520d1f42af253acb05df15c5d69d2f93f4e986bd57be05f07d18414f","variacao_id":"","quantidade":"1"} csrf=ok
-2026-11-26T07:25:52+01:00 {"csrf":"638241ef520d1f42af253acb05df15c5d69d2f93f4e986bd57be05f07d18414f","variacao_id":"","quantidade":"1"} csrf=ok
-2026-11-26T07:27:51+01:00 {"csrf":"638241ef520d1f42af253acb05df15c5d69d2f93f4e986bd57be05f07d18414f","variacao_id":"","quantidade":"1"} csrf=ok
