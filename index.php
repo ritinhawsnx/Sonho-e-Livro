@@ -38,9 +38,14 @@ switch ($controller) {
 
 
     case 'venda':
-        require_once __DIR__ . '/controllers/VendaController.php';
-        $c = new VendaController();
-        break;
+    require_once __DIR__ . '/controllers/VendaController.php';
+    $c = new VendaController();
+    break;
+
+case 'pedido':
+    require_once __DIR__ . '/controllers/PedidoController.php';
+    $c = new PedidoController();
+    break;
 
 
     case 'relatorio':
@@ -93,12 +98,24 @@ switch ($controller) {
         $c = new ClienteController();
         break;
 
-    case 'pedido':
+       case 'pedido':
         require_once __DIR__ . '/config/helpers.php';
         require_once __DIR__ . '/controllers/PedidoController.php';
         $c = new PedidoController();
         break;
 
+    // ==================== DASHBOARD (ADMIN) ====================
+
+    case 'promocao':
+        require_once __DIR__ . '/controllers/AuthController.php';
+        require_once __DIR__ . '/controllers/PromocaoController.php';
+        $c = new PromocaoController();
+        break;
+
+    case 'dashboard':
+        require_once __DIR__ . '/controllers/DashboardController.php';
+        $c = new DashboardController();
+        break;
 
     // Caminho padrão caso o controller não exista
     default:
